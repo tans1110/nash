@@ -22,6 +22,8 @@ DOMAIN-SUFFIX,chts.tw
 DOMAIN-SUFFIX,eland-tech.com
 DOMAIN-SUFFIX,holmesmind.com
 IP-CIDR,202.39.225.0/24,no-resolve
+DOMAIN-SUFFIX,holmesmind.com⁠
+DOMAIN-SUFFIX,eland-tech.com⁠
 
 # > 华文电视
 USER-AGENT,HWTVMobile*
