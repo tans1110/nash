@@ -18,6 +18,8 @@ DOMAIN-KEYWORD,hamivideo
 DOMAIN-SUFFIX,hinet.net
 DOMAIN-SUFFIX,cht.tw
 DOMAIN-SUFFIX,chts.tw
+⁠DOMAIN-SUFFIX,eland-tech.com
+DOMAIN-SUFFIX,holmesmind.com
 IP-CIDR,202.39.225.0/24,no-resolve
 
 # > 华文电视
@@ -86,5 +88,5 @@ DOMAIN,live-1-twm.akamaized.net
 DOMAIN,tv.fltvshow.com.tw
 DOMAIN,www.dalitv.com.tw
 DOMAIN,5cac63a7bf69d.streamlock.net
-IP-CIDR,123.51.231.132/32
-IP-CIDR,60.250.121.103/32
+IP-CIDR,123.51.231.132/32,no-resolve
+IP-CIDR,60.250.121.103/32,no-resolve
