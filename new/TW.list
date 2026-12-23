@@ -2,7 +2,7 @@
 DOMAIN-SUFFIX,litv.tv
 DOMAIN-KEYWORD,ofiii
 DOMAIN-KEYWORD,ofifreetv
-DOMAIN-KEYWORD,ntdofifreepc
+DOMAIN-KEYWORD,ofifreepc
 
 # > Myvideo
 DOMAIN-SUFFIX,myvideo.net.tw
@@ -10,14 +10,14 @@ DOMAIN-SUFFIX,catch.net.tw
 DOMAIN,a1879.dscw14.akamai.net
 DOMAIN,applemediaservice.keydelivery.southeastasia.media.azure.net
 DOMAIN,akamaiendpoint-applemediaservice-aase.streaming.media.azure.net
-IP-CIDR,60.199.188.0/24,no-resolve
+IP-CIDR,60.199.0.0/16,no-resolve
 IP-CIDR,175.99.91.0/24,no-resolve
 
 # > Hamivideo
 DOMAIN-KEYWORD,hamivideo
+DOMAIN-SUFFIX,hinet.net
 DOMAIN-SUFFIX,cht.tw
 DOMAIN-SUFFIX,chts.tw
-DOMAIN-SUFFIX,hinet.net
 IP-CIDR,202.39.225.0/24,no-resolve
 
 # > 华文电视
